@@ -1,0 +1,8 @@
+node_modules
+dist
+web
+.git
+.env
+.specstory
+.shots
+*.log

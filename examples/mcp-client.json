@@ -1,0 +1,17 @@
+{
+  "_comment": "Point any MCP client (Claude Desktop, Cursor, MCP Inspector) at Sentinel.",
+  "mcpServers": {
+    "sentinel-local": {
+      "type": "http",
+      "url": "http://localhost:8787/mcp"
+    },
+    "sentinel-standalone": {
+      "type": "http",
+      "url": "http://localhost:8788/mcp"
+    },
+    "sentinel-stdio": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/server.ts", "--stdio"]
+    }
+  }
+}
